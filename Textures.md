@@ -1,3 +1,5 @@
+## Texture API Proposal - Draft
+
 ### Color Texture
 ```
 var texture:ITexture = Texture.fromColor(0xFFFF99AA);
