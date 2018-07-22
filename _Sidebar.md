@@ -1,3 +1,8 @@
+**Dependencies**
+* Haxe
+* Lime
+* OpenFL
+
 **Basics**
 * [Display Objects](https://github.com/peteshand/fuse/wiki/Display-Objects)
   * Image
