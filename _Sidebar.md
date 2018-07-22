@@ -28,4 +28,5 @@
 * [Texture Batching](https://github.com/peteshand/fuse/wiki/Texture-Batching)
 * [Alpha Masking](https://github.com/peteshand/fuse/wiki/Alpha-Masking)
 * Workers
+* Frame Skipping
 
