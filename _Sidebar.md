@@ -1,7 +1,7 @@
 **Dependencies**
-* Haxe
-* Lime
-* OpenFL
+* [Haxe](http://haxe.org)
+* [OpenFL](http://openfl.org)
+* [Lime](http://www.openfl.org/lime/)
 
 **Basics**
 * [Display Objects](https://github.com/peteshand/fuse/wiki/Display-Objects)
