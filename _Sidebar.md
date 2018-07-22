@@ -27,4 +27,5 @@
 * [Texture Upload Queueing](https://github.com/peteshand/fuse/wiki/Texture-Upload-Queueing)
 * [Texture Batching](https://github.com/peteshand/fuse/wiki/Texture-Batching)
 * [Alpha Masking](https://github.com/peteshand/fuse/wiki/Alpha-Masking)
+* Workers
 
