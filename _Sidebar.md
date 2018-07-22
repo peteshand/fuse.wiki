@@ -1,5 +1,8 @@
 **Basics**
 * [Display Objects](https://github.com/peteshand/fuse/wiki/Display-Objects)
+* * Quad
+* * Image
+* * Video
 * [Textures](https://github.com/peteshand/fuse/wiki/Textures)
 
 **Features**
