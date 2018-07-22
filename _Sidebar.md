@@ -18,6 +18,8 @@
   * Render Texture
   * Texture Atlas
 * Interactivity
+* Masking
+
 
 **Features**
 * [Real time Texture Packing](https://github.com/peteshand/fuse/wiki/Real-time-Texture-Packing)
