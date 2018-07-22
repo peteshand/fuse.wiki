@@ -10,8 +10,8 @@
   * Colour Texture
   * Image Texture
   * Video Texture
-  * Texture Atlas
   * Render Texture
+  * Texture Atlas
 
 **Features**
 * [Real time Texture Packing](https://github.com/peteshand/fuse/wiki/Real-time-Texture-Packing)
