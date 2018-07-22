@@ -1,0 +1,2 @@
+### Lightweight Alpha Masking
+Masking has been implemented within the base fuse fragment shader. This enables image to display object alpha masking with no additional draw calls and at almost no extra performance hit.
