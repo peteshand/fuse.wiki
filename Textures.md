@@ -1,16 +1,31 @@
-`var texture:ITexture = Texture.fromColor(0xFFFF99AA);`
+### Color Texture
+```
+var texture:ITexture = Texture.fromColor(0xFFFF99AA);
+```
 
+### Image Texture from BitmapData
 ```
 var bmd:BitmapData = Assets.getBitmapData("path/to/image.png");
 var texture:ITexture = Texture.fromBitmap(bmd);
 ```
 
-`var texture:ITexture = Texture.fromImage("url/to/image.png");`
+### Image Texture from URL
+```
+var texture:ITexture = Texture.fromImageURL("url/to/image.png");
+```
 
-`var texture:ITexture = Texture.fromImages(["url/to/image1.png", "url/to/image2.png"]);`
+### Video Texture from URL
+```
+var texture:ITexture = Texture.fromVideoURL("url/to/video.mp4");
+```
 
-`var texture:ITexture = Texture.fromVideo("url/to/video.mp4");`
+### Texture Atlas from URLs
+```
+var urls:Array<String> = ["url/to/image1.png", "url/to/image2.png"];
+var texture:ITexture = Texture.fromImageURLs(urls);
+```
 
+### Texture Atlas from Textures
 ```
 var textures:Array<ITexture> = [texture1, texture2, texture3];
 var texture:ITexture = Texture.fromTextures(textures);
