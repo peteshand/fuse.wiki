@@ -1,2 +1,2 @@
-Texture Batching
+### Texture Batching
 Up to 8 Textures are able to be drawn within a single draw call. This is accomplished by setting a texture index in each quads vertex data and then isolating the appropriate texture in the fragment shader.
