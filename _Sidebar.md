@@ -2,7 +2,6 @@
 * [Display Objects](https://github.com/peteshand/fuse/wiki/Display-Objects)
   * Quad
   * Image
-  * Video
   * Text
   * MovieClip
   * Container / Sprite
@@ -12,6 +11,7 @@
   * Image Texture
   * Video Texture
   * Texture Atlas
+  * Render Texture
 
 **Features**
 * [Real time Texture Packing](https://github.com/peteshand/fuse/wiki/Real-time-Texture-Packing)
