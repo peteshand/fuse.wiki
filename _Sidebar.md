@@ -12,11 +12,9 @@
   * Container / Sprite
   * Stage
 * [Textures](https://github.com/peteshand/fuse/wiki/Textures)
-  * Colour Texture
+  * Bitmap Texture
   * Image Texture
   * Video Texture
-  * Render Texture
-  * Texture Atlas
 * Interactivity
 * Masking
 
