@@ -1,18 +1,18 @@
-## Texture API Proposal - Draft
+## Texture API
 
 ### Texture from BitmapData
 ```
-var bmd:BitmapData = Assets.getBitmapData("path/to/image.png");
-var texture:ITexture = new BitmapTexture(bmd);
+var bitmapData = Assets.getBitmapData("path/to/image.png");
+var texture = new BitmapTexture(bitmapData);
 ```
 
 ### Texture from URL
 ```
-var texture:ITexture = new ImageTexture("url/to/image.png");
+var texture = new ImageTexture("url/to/image.png");
 ```
 
 ### Video Texture from URL
 ```
-var texture:VideoTexture = new VideoTexture("url/to/video.mp4");
+var texture = new VideoTexture("url/to/video.mp4");
 texture.play();
 ```
