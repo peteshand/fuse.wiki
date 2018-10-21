@@ -7,6 +7,7 @@
 * [Display Objects](https://github.com/peteshand/fuse/wiki/Display-Objects)
   * [Image](https://github.com/peteshand/fuse/wiki/Image)
   * [Quad](https://github.com/peteshand/fuse/wiki/Quad)
+  * [Quad With Gradient](https://github.com/peteshand/fuse/wiki/Quad-With-Gradient)
   * Text
   * MovieClip
   * Container / Sprite
