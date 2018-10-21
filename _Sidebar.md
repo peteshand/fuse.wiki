@@ -6,7 +6,7 @@
 **Basics**
 * [Display Objects](https://github.com/peteshand/fuse/wiki/Display-Objects)
   * [Image](https://github.com/peteshand/fuse/wiki/Image)
-  * Quad
+  * [Quad](https://github.com/peteshand/fuse/wiki/Quad)
   * Text
   * MovieClip
   * Container / Sprite
