@@ -16,7 +16,6 @@ class FuseMain extends Sprite
 		
 		textField = new TextField(512, 256);
 		addChild(textField);
-		textField.directRender = false;
 		textField.embedFonts = true;
 		textField.defaultTextFormat = new TextFormat('Katamotz Ikasi', 80, 0xFFFFFF);
 		textField.wordWrap = true;
