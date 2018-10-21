@@ -8,7 +8,7 @@
   * [Image](https://github.com/peteshand/fuse/wiki/Image)
   * [Quad](https://github.com/peteshand/fuse/wiki/Quad)
   * [Quad With Gradient](https://github.com/peteshand/fuse/wiki/Quad-With-Gradient)
-  * Text
+  * [Text](https://github.com/peteshand/fuse/wiki/TextField)
   * MovieClip
   * Container / Sprite
   * Stage
