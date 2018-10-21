@@ -1,3 +1,6 @@
+A live demo of this feature can be [viewed here](http://peteshand.net/samples/#/image):
+
+
 ```
 package fuse.sample.image;
 
